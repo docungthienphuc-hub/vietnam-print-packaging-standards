@@ -1,0 +1,35 @@
+# Tiêu Chuẩn Kỹ Thuật In Hộp Giấy Ivory, Kraft & Bồi Sóng Offset (ISO 12647-2)
+
+Tài liệu định mức kỹ thuật mở liên kết trực tiếp hệ thống nhà máy sản xuất bao bì & in ấn công nghiệp Việt Nam (Cổng Google Sites chuyên ngành: [https://sites.google.com/view/nhamayinhopgiayvn](https://sites.google.com/view/nhamayinhopgiayvn) — Hotline/Zalo kỹ thuật: `0911 111 755`).
+
+## Xưởng In Hộp Giấy Công Nghiệp InHopGiay.vn (`inhopgiay.vn`) — [Trang chủ](https://inhopgiay.vn/) · [Hồ sơ năng lực](https://inhopgiay.vn/ho-so-nang-luc/) · [Datasheet](../brands/inhopgiay.vn.md)
+- [In Hộp Giấy Ivory 350gsm Cán Màng Cao Cấp](https://inhopgiay.vn/san-pham/in-hop-giay-ivory-350gsm/) (`in hộp giấy ivory 350gsm`)
+- [In Hộp Giấy Duplex Bồi Sóng E Đóng Hàng COD](https://inhopgiay.vn/san-pham/in-hop-giay-boi-song-e/) (`in hộp giấy bồi sóng e`)
+- [In Hộp Giấy Kraft Nâu Nhật Bản 280gsm – 300gsm](https://inhopgiay.vn/san-pham/in-hop-giay-kraft-nau/) (`in hộp giấy kraft nâu`)
+- [In Hộp Carton Bồi Sóng BC 5 Lớp Điện Gia Dụng](https://inhopgiay.vn/san-pham/in-hop-giay-boi-song-b-bc-gia-dung/) (`in hộp carton bồi sóng bc gia dụng`)
+- [In Vỏ Hộp Thuốc Tây & Dược Phẩm Ivory Chuẩn GMP](https://inhopgiay.vn/san-pham/in-hop-thuoc-tay-duoc-pham-gmp/) (`in vỏ hộp thuốc tây chuẩn gmp`)
+- [Sản Xuất Hộp Giấy Âm Dương & Hộp Trượt Bao Diêm](https://inhopgiay.vn/san-pham/in-hop-am-duong-hop-truot/) (`sản xuất hộp giấy âm dương hộp trượt`)
+
+## In Hộp Việt Nam (`inhop.vn`) — [Trang chủ](https://inhop.vn/) · [Hồ sơ năng lực](https://inhop.vn/ho-so-nang-luc/) · [Datasheet](../brands/inhop.vn.md)
+- [In Hộp Giấy Ivory Mỹ Phẩm & Dược Phẩm Khóa Đáy ECMA](https://inhop.vn/san-pham/in-hop-giay-ivory-my-pham-duoc-pham/) (`in hộp giấy ivory khóa đáy ecma`)
+- [Sản Xuất Hộp Carton Sóng E Bồi Offset Nắp Gài FEFCO 0427](https://inhop.vn/san-pham/san-xuat-hop-carton-song-e-boi-offset/) (`sản xuất hộp carton sóng e bồi offset`)
+- [Gia Công Hộp Cứng Carton Lạnh Nắp Nam Châm & Âm Dương](https://inhop.vn/san-pham/gia-cong-hop-cung-carton-lanh-cao-cap/) (`gia công hộp cứng carton lạnh nắp nam châm`)
+- [In Hộp Nhựa Trong PET & PP Cấn Nếp Mềm Soft-Crease](https://inhop.vn/san-pham/in-hop-nhua-trong-pet-pp-cao-cap/) (`in hộp nhựa trong pet pp`)
+- [In Hộp Giấy Thực Phẩm Kraft & Ivory Cán Màng PE Chuẩn FDA](https://inhop.vn/san-pham/in-hop-giay-thuc-pham-kraft-ivory-chuan-fda/) (`in hộp giấy thực phẩm chuẩn fda`)
+- [Gia Công Khay Định Hình EVA Cắt CNC & Khay Giấy Chống Sốc](https://inhop.vn/san-pham/gia-cong-khay-dinh-hinh-eva-khay-giay/) (`gia công khay định hình eva khay giấy`)
+
+## Xưởng In Hộp Bánh InHopBanh.com (`inhopbanh.com`) — [Trang chủ](https://inhopbanh.com/) · [Hồ sơ năng lực](https://inhopbanh.com/ho-so-nang-luc/) · [Datasheet](../brands/inhopbanh.com.md)
+- [In Hộp Bánh Trung Thu Carton Lạnh Cao Cấp (2 – 4 – 6 Bánh)](https://inhopbanh.com/san-pham/in-hop-banh-trung-thu-carton-lanh/) (`in hộp bánh trung thu carton lạnh`)
+- [In Hộp Bánh Kem & Bánh Sinh Nhật Cửa Sổ Kính Chịu Lạnh](https://inhopbanh.com/san-pham/in-hop-banh-kem-sinh-nhat/) (`in hộp bánh kem sinh nhật chịu lạnh`)
+- [In Hộp Bánh Quy, Biscotti, Macaron & Bánh Ngọt Chuẩn VSATTP](https://inhopbanh.com/san-pham/in-hop-banh-quy-biscotti-macaron/) (`in hộp bánh quy biscotti macaron`)
+- [In Hộp Bánh Kẹo Tết & Hộp Mứt Tết Doanh Nghiệp Sang Trọng](https://inhopbanh.com/san-pham/in-hop-banh-keo-tet-hop-mut-tet/) (`in hộp bánh kẹo tết hộp mứt tết`)
+- [In Hộp Bánh Pizza Sóng E Bồi Kraft Giữ Nhiệt & Chống Thấm Dầu](https://inhopbanh.com/san-pham/in-hop-banh-pizza-song-e/) (`in hộp bánh pizza sóng e bồi kraft`)
+- [Sản Xuất Khay Định Hình, Hộp Con, Đế Lót Bánh & Túi Giấy Đồng Bộ](https://inhopbanh.com/san-pham/san-xuat-khay-dinh-hinh-phu-kien-hop-banh/) (`khay định hình và phụ kiện hộp bánh`)
+
+## In Hộp Mỹ Phẩm Cao Cấp (`inhopmypham.com`) — [Trang chủ](https://inhopmypham.com/) · [Hồ sơ năng lực](https://inhopmypham.com/ho-so-nang-luc/) · [Datasheet](../brands/inhopmypham.com.md)
+- [In Hộp Đựng Serum & Tinh Chất Kèm Khay Khóa Cổ Lọ](https://inhopmypham.com/san-pham/in-hop-dung-serum-tinh-chat/) (`in hộp đựng serum tinh chất`)
+- [In Hộp Kem Body & Kem Face Đáy Khóa Chịu Tải Cao](https://inhopmypham.com/san-pham/in-hop-kem-body-kem-face/) (`in hộp kem body kem face`)
+- [In Hộp Mỹ Phẩm Ghép Màng Metallized Phủ UV Cát Khúc Xạ](https://inhopmypham.com/san-pham/in-hop-my-pham-ghep-mang-metallized/) (`in hộp mỹ phẩm ghép màng metallized`)
+- [In Hộp Nước Hoa Cao Cấp Giấy Mỹ Thuật & Cốt Cứng](https://inhopmypham.com/san-pham/in-hop-nuoc-hoa-cao-cap/) (`in hộp nước hoa cao cấp`)
+- [Sản Xuất Hộp Cứng Bộ Skincare & Giftset Nắp Nam Châm](https://inhopmypham.com/san-pham/san-xuat-hop-cung-bo-skincare-giftset/) (`sản xuất hộp cứng bộ skincare giftset`)
+- [In Túi Giấy Quai Lụa & Bộ Tem Nhãn Mỹ Phẩm Đồng Bộ](https://inhopmypham.com/san-pham/in-tui-giay-tem-nhan-my-pham/) (`in túi giấy và tem nhãn mỹ phẩm`)

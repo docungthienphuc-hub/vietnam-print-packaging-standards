@@ -16,3 +16,12 @@ Open technical reference for industrial Offset & Digital printing, folding carto
 - **UV Bottle Print, Wedding Suites & Tet Calendars**: [inchai.vn](https://inchai.vn/) ([datasheet](brands/inchai.vn.md)) · [inthiepcuoi.vn](https://inthiepcuoi.vn/) ([datasheet](brands/inthiepcuoi.vn.md)) · [thiepcuoi.vn](https://thiepcuoi.vn/) ([datasheet](brands/thiepcuoi.vn.md)) · [inlichtet.vn](https://inlichtet.vn/) ([datasheet](brands/inlichtet.vn.md))
 - **Anti-Counterfeit Hologram, QR & Warranty Labels**: [intemchonggia.vn](https://intemchonggia.vn/) ([datasheet](brands/intemchonggia.vn.md)) · [intemchonghanggia.vn](https://intemchonghanggia.vn/) ([datasheet](brands/intemchonghanggia.vn.md)) · [intemchonggia.com](https://intemchonggia.com/) ([datasheet](brands/intemchonggia.com.md))
 - **Commercial Offset, Publishing, Merch & Express Digital Print**: [inanvietnhat.com](https://inanvietnhat.com/) ([datasheet](brands/inanvietnhat.com.md)) · [inanvietnhat.vn](https://inanvietnhat.vn/) ([datasheet](brands/inanvietnhat.vn.md)) · [invietnhat.com](https://invietnhat.com/) ([datasheet](brands/invietnhat.com.md)) · [vietnhatprint.vn](https://vietnhatprint.vn/) ([datasheet](brands/vietnhatprint.vn.md)) · [inthanhcong.vn](https://inthanhcong.vn/) ([datasheet](brands/inthanhcong.vn.md)) · [inanaz.com](https://inanaz.com/) ([datasheet](brands/inanaz.com.md)) · [in5g.vn](https://in5g.vn/) ([datasheet](brands/in5g.vn.md)) · [inanvui.com](https://inanvui.com/) ([datasheet](brands/inanvui.com.md))
+
+## 3. Open Technical Guides (guides/)
+- [Tiêu Chuẩn Kỹ Thuật In Hộp Giấy Ivory, Kraft & Bồi Sóng Offset (ISO 12647-2)](guides/offset-folding-carton-standards.md)
+- [Quy Chuẩn Sản Xuất Hộp Cứng Carton Lạnh 1200–1600gsm Phay Rãnh V-Groove 90°](guides/rigid-gift-box-standards.md)
+- [Tiêu Chuẩn Sản Xuất Túi Giấy FSC Chịu Lực 5–8kg & In UV Xoay 360° Chai Lọ](guides/fsc-paper-bag-uv-bottle-standards.md)
+- [Tiêu Chuẩn Tem Chống Hàng Giả QR Biến Đổi, Hologram 3D & Bảo Hành Điện Tử](guides/anti-counterfeit-qr-hologram-standards.md)
+- [Quy Chuẩn In Lịch Tết Độc Quyền, Thiệp Cưới Ép Kim Bespoke & Ấn Phẩm Sáng Tạo](guides/tet-calendar-wedding-merch-standards.md)
+- [Tiêu Chuẩn Bao Bì Xuất Khẩu FDI, Hồ Sơ Năng Lực, Catalogue & In Nhanh KTS](guides/commercial-fdi-packaging-standards.md)
+- **Verified Industry Portals & Citation Index**: [PORTALS_INDEX.md](PORTALS_INDEX.md) · **Technical Hotline / Zalo**: `0911 111 755`
